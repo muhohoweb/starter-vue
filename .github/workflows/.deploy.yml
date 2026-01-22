@@ -39,7 +39,7 @@ jobs:
 
       - name: Deploy to S3
         run: |
-          aws s3 sync dist/ s3://muhohodev/ --delete --acl public-read
+          aws s3 sync dist/ s3://muhohodev/ --delete
 
 #      - name: Invalidate CloudFront cache (optional)
 #        run: |
