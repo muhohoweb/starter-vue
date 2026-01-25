@@ -2,7 +2,7 @@
   <div class="portfolio-wrapper">
     <nav :class="{ scrolled: isScrolled }">
       <div class="nav-container">
-        <div class="nav-brand">Portfolio</div>
+        <div class="nav-brand">Muhoho Jeremy</div>
         <ul class="nav-links">
           <li v-for="section in sections" :key="section.id">
             <a
