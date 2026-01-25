@@ -225,7 +225,7 @@
 
 <script>
 export default {
-  name: 'Portfolio',
+  name: 'Muhoho Jeremy',
   data() {
     return {
       isScrolled: false,
